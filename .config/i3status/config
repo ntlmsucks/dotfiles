@@ -1,0 +1,47 @@
+general {
+    colors = true
+    interval = 1
+}
+
+order += "cpu_usage"
+order += "memory"
+order += "disk /"
+order += "battery 0"
+order += "ethernet tun0"
+order += "wireless _first_"
+order += "tztime local"
+
+cpu_usage {
+    format = "CPU %usage"
+}
+
+memory {
+    format = "RAM %used"
+}
+
+disk "/" {
+    format = "DISK %avail"
+}
+
+battery 0 {
+    format = "%status %percentage %remaining"
+    path = "/sys/class/power_supply/BAT%d/uevent"
+}
+
+
+wireless _first_{
+    format_up = "WiFi %quality %ip"
+    format_down = "WiFi down"
+
+}
+
+
+ethernet tun0 {
+    format_up = "tun0: %ip"
+    format_down = "tun0: down"
+}
+
+tztime local {
+    format = "%Y-%m-%d %H:%M:%S"
+}
+
