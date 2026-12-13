@@ -1,10 +1,8 @@
 syntax on
 set number
 set relativenumber
-"colo default
 set autoindent
 set tabstop=4
-
 
 " plugin manager
 call plug#begin('~/.vim/plugged')
@@ -35,7 +33,6 @@ set hidden
 set updatetime=300
 set signcolumn=yes
 highlight SignColumn ctermbg=black guibg=#000000
-
 
 inoremap <silent><expr> <C-f>
       \ coc#pum#visible() ? coc#pum#confirm() : "\<C-f>"
