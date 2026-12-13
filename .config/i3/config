@@ -70,13 +70,13 @@ bindsym $mod+Return exec i3-sensible-terminal
 
 bindsym $mod+n exec firefox
 
-bindsym $mod+p exec /home/$USER/.config/i3/keyboard.sh
+bindsym $mod+p exec $HOME/.config/i3/keyboard.sh
 
 bindsym Print exec maim -s | xclip -selection clipboard -t image/png
 
 bindsym Shift+Print exec maim -s ~/Pictures/maim/$(date +%s).png 
 
-bindsym $mod+Shift+p exec i3lock --image=/home/$USER/.config/i3/lockscreen.png && sleep 1 && xset dpms force off
+bindsym $mod+Shift+p exec i3lock --image=$HOME/.config/i3/lockscreen.png && sleep 1 && xset dpms force off
 
 # kill focused window
 bindsym $mod+Shift+q kill
